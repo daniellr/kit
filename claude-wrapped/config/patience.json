@@ -1,0 +1,21 @@
+{
+  "_doc": "Slide de paciencia: cuántas veces le repetiste algo a Claude. scripts/export_stats.py cuenta en tus mensajes escritos cada aparición de las palabras clave (sin distinguir mayúsculas ni tildes). Una palabra que termina en * cuenta también lo que sigue ('emoji*' cuenta 'emoji' y 'emojis'). label va arriba de la slide, remate abajo ({count}: el total; {next}: el total + 1), cardLabel en la tarjeta final y rotan muestra las palabras que van pasando en la animación. Si cada palabra tiene una forma mala y una buena (como 'tenés' → 'tienes'), ponlas en pairs y la slide las tacha y corrige. banned: si le dejaste una lista de palabras prohibidas, cuántas son (o null). Cambia lo que quieras y vuelve a correr export_stats.py.",
+  "label": "Veces que le dijiste “de nuevo”, “otra vez” o “así no”",
+  "keywords": ["de nuevo", "otra vez", "así no"],
+  "rotan": ["de nuevo", "otra vez", "así no"],
+  "pairs": [],
+  "remate": "La paciencia también se entrena.",
+  "cardLabel": "veces que le repetí algo",
+  "banned": null,
+
+  "_ejemplo": {
+    "_doc": "Ejemplo, no se usa: alguien que le pide a Claude que no le hable con voseo. Para usarlo, copia estos campos arriba.",
+    "label": "Veces que le pediste que no te hablara en argentino",
+    "keywords": ["argentin*", "voseo", "rioplatense"],
+    "rotan": [],
+    "pairs": [["tenés", "tienes"], ["podés", "puedes"], ["querés", "quieres"], ["sabés", "sabes"], ["vos", "tú"]],
+    "remate": "La {next} viene en camino.",
+    "cardLabel": "veces que lo pillé hablándome en argentino",
+    "banned": 12
+  }
+}

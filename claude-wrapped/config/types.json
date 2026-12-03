@@ -1,0 +1,81 @@
+{
+  "_doc": "Reglas deterministas del tipo. Cada regla calcula un puntaje = métrica / umbral (o umbral / métrica cuando la regla pide 'menos que'). Gana el puntaje más alto entre las reglas que cumplen todas sus condiciones (puntaje >= 1). Empate: el orden de esta lista. Si ninguna cumple, gana la de puntaje más alto igual. Calibra los umbrales con exports de amigos.",
+  "types": [
+    {
+      "id": "buho",
+      "name": "Modo búho",
+      "rules": [{"metric": "lateNightShare", "op": ">", "value": 0.25}],
+      "why": "{lateNightPct}% de tus mensajes los mandaste entre la medianoche y las 5 am.",
+      "remate": "Tus mejores ideas llegan cuando todos duermen. O eso crees."
+    },
+    {
+      "id": "jefatura",
+      "name": "Jefatura",
+      "rules": [{"metric": "correctionsPerChat", "op": ">", "value": 1.5}],
+      "why": "Corregiste {correctionsPerChat} veces por chat, en promedio.",
+      "remate": "Claude no tiene contrato, pero igual le haces evaluación de desempeño."
+    },
+    {
+      "id": "protocolo",
+      "name": "Puro protocolo",
+      "rules": [{"metric": "mannersPerMessage", "op": ">", "value": 0.15}],
+      "why": "Uno de cada {mannersEvery} mensajes tuyos trae un gracias, un por favor o un perdón.",
+      "remate": "Si las máquinas toman el control, a ti te perdonan."
+    },
+    {
+      "id": "telegrama",
+      "name": "Telegrama",
+      "rules": [
+        {"metric": "medianWordsMine", "op": "<", "value": 8},
+        {"metric": "claudeToMeWords", "op": ">", "value": 10}
+      ],
+      "why": "Tus mensajes tienen {medianWordsMine} palabras. Claude te contestó {claudeToMeWords} veces más.",
+      "remate": "Tú pones el título, Claude escribe el libro."
+    },
+    {
+      "id": "testamento",
+      "name": "Testamento",
+      "rules": [{"metric": "medianWordsMine", "op": ">", "value": 60}],
+      "why": "Tu mensaje típico tiene {medianWordsMine} palabras.",
+      "remate": "Claude lee todo. Tus amigos, no tanto."
+    },
+    {
+      "id": "seria",
+      "name": "Relación seria",
+      "rules": [
+        {"metric": "streakDays", "op": ">", "value": 30},
+        {"metric": "activeDaysShare", "op": ">", "value": 0.7}
+      ],
+      "why": "Hablaste con Claude {activeDaysPct}% de los días, con una racha de {streakDays}.",
+      "remate": "Ya es hora de presentarlo en la casa."
+    },
+    {
+      "id": "medico",
+      "name": "Visita de médico",
+      "rules": [
+        {"metric": "activeDaysShare", "op": "<", "value": 0.15},
+        {"metric": "messagesPerChat", "op": "<", "value": 4}
+      ],
+      "why": "Entraste {activeDays} días del año y te fuiste rápido.",
+      "remate": "Llegas, preguntas y te vas. Sin despedirte."
+    },
+    {
+      "id": "obra",
+      "name": "Obra gruesa",
+      "rules": [{"metric": "buildScore", "op": ">", "value": 1}],
+      "why": "{codeChatsPct}% de tus chats traen código y firmaste {commits} commits con Claude Code.",
+      "remate": "Lo tuyo no es conversar. Es construir."
+    }
+  ],
+  "buildScore": {
+    "_doc": "buildScore = max(codeChatShare / codeChatShare_ref, commits / commits_ref, claudeCodeMessages / claudeCodeMessages_ref)",
+    "codeChatShare_ref": 0.4,
+    "commits_ref": 200,
+    "claudeCodeMessages_ref": 1500
+  },
+  "corrections": {
+    "_doc": "Un mensaje mío es corrección si empieza con un prefijo o contiene una frase. Se cuenta una vez por mensaje.",
+    "startsWith": ["no,", "no.", "no ", "nop"],
+    "contains": ["eso no", "está mal", "esta mal", "te equivocaste", "corrige", "corrígelo", "así no", "asi no", "de nuevo", "otra vez", "no es eso", "no era eso", "no te pedí", "no te pedi"]
+  }
+}
