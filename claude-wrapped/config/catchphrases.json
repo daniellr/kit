@@ -1,0 +1,173 @@
+{
+  "_doc": "Ranking de muletillas informales. Cada entrada: forma que se muestra → variantes (en minúscula y sin tildes). Las marcadas en 'positional' también son palabras normales: cuentan solo al inicio de un mensaje o frase, solas, o seguidas de coma. 'laugh' cuenta risas (jaja, jajaja, jajjaja…) como una sola muletilla. Agrega o saca las tuyas. pls y porfa no están: cuentan como 'por favor' en Educación. cardWord: si quieres que la tarjeta final muestre otra palabra que la primera del ranking (por ejemplo \"dale\"), escríbela acá; con null va la primera del ranking. weon: si esa muletilla no entra al ranking, el remate cuenta cuántas veces la usaste.",
+  "minUses": 10,
+  "informal": {
+    "ya": [
+      "ya",
+      "yaa",
+      "yaaa"
+    ],
+    "oye": [
+      "oye",
+      "oie"
+    ],
+    "igual": [
+      "igual"
+    ],
+    "onda": [
+      "onda"
+    ],
+    "bueno": [
+      "bueno",
+      "buenoo"
+    ],
+    "mira": [
+      "mira"
+    ],
+    "ojo": [
+      "ojo"
+    ],
+    "claro": [
+      "claro"
+    ],
+    "obvio": [
+      "obvio"
+    ],
+    "po": [
+      "po",
+      "poh"
+    ],
+    "cachai": [
+      "cachai",
+      "cachay"
+    ],
+    "weón": [
+      "weon",
+      "wn",
+      "weona",
+      "weones"
+    ],
+    "wea": [
+      "wea",
+      "weas"
+    ],
+    "vo": [
+      "vo",
+      "voh"
+    ],
+    "pucha": [
+      "pucha",
+      "puchaa"
+    ],
+    "bacán": [
+      "bacan",
+      "bakan",
+      "bacanisimo"
+    ],
+    "la raja": [
+      "la raja"
+    ],
+    "fome": [
+      "fome"
+    ],
+    "cuático": [
+      "cuatico"
+    ],
+    "brígido": [
+      "brigido"
+    ],
+    "al tiro": [
+      "al tiro",
+      "altiro"
+    ],
+    "sipo": [
+      "sipo",
+      "si po"
+    ],
+    "yapo": [
+      "yapo",
+      "ya po"
+    ],
+    "nopo": [
+      "nopo",
+      "no po"
+    ],
+    "wena": [
+      "wena",
+      "weena"
+    ],
+    "harto": [
+      "harto",
+      "harta",
+      "hartos",
+      "hartas"
+    ],
+    "caleta": [
+      "caleta"
+    ],
+    "chuta": [
+      "chuta"
+    ],
+    "nomás": [
+      "nomas"
+    ],
+    "oka": [
+      "oka",
+      "okis",
+      "okey"
+    ],
+    "sip": [
+      "sip",
+      "sipi"
+    ],
+    "nop": [
+      "nop",
+      "nopi"
+    ],
+    "xd": [
+      "xd",
+      "xdd",
+      "xddd"
+    ],
+    "idk": [
+      "idk"
+    ],
+    "lol": [
+      "lol"
+    ],
+    "bro": [
+      "bro"
+    ],
+    "btw": [
+      "btw"
+    ],
+    "mmm": [
+      "mmm",
+      "mmmm",
+      "mm"
+    ],
+    "uf": [
+      "uf",
+      "uff",
+      "ufff"
+    ]
+  },
+  "positional": [
+    "ya",
+    "oye",
+    "igual",
+    "onda",
+    "bueno",
+    "mira",
+    "ojo",
+    "claro",
+    "obvio"
+  ],
+  "laugh": "jaja",
+  "cardWord": null,
+  "weon": "weón",
+  "remates": {
+    "_weon": "Y “weón”: {n} {vez}. Con Claude te portas bien.",
+    "_default": "Claude ya se las sabe de memoria."
+  }
+}

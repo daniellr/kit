@@ -9,6 +9,7 @@ Las skills, que sí se instalan, están en [daniellr/skills](https://github.com/
 | Prompt | Para qué sirve |
 |---|---|
 | [Content OS](prompts/content-os) | Claude Code te arma tu propio sistema de métricas de Instagram: ingesta diaria, dashboard privado y propuestas semanales. |
+| [Claude Wrapped](claude-wrapped) | Tu año con Claude en historias, con tus datos reales: Claude Code lo arma desde tu export, en tu computador. |
 
 ## Cómo se usa un prompt
 

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05070C">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wrapped">
+<link rel="manifest" href="manifest.webmanifest">
+<script>if (new URLSearchParams(location.search).has('grabar')) document.documentElement.classList.add('rec');</script>
+<title>Claude Wrapped</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=TikTok+Sans:wdth,wght@75..150,300..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="story" id="story" tabindex="0" aria-label="Claude Wrapped en historias. Toca a la derecha para avanzar.">
+  <div class="bars" aria-hidden="true"></div>
+</div>
+
+<div class="ctl">
+  <div class="row">
+    <button id="share" class="share" type="button">Compartir</button>
+  </div>
+  <p class="note"><span id="src"></span> <span class="long">Toca la derecha para avanzar y la izquierda para volver; mantén apretado para pausar.</span></p>
+</div>
+
+<script src="vendor/html-to-image-1.11.11.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
